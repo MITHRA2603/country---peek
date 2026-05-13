@@ -123,4 +123,4 @@ function CountryPage() {
   )
 }
 
-export default CountryPage
+export default CountryPage;
